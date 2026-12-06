@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Logs and test output
+*.log
+coverage/
+.nyc_output/
+
+# Local data (saved prompts / bundles)
+data/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Packaged extensions
+*.zip
+*.crx
+
+# Python (legacy scripts)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp

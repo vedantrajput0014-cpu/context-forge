@@ -1,0 +1,27 @@
+{
+  "name": "context-forge",
+  "version": "0.6.1",
+  "private": true,
+  "type": "module",
+  "description": "Offline context-engineering workbench for Chrome: refine vague prompts, compress prompts, pack codebases, compact long chats, and A/B evaluate prompt rewrites.",
+  "license": "MIT",
+  "keywords": [
+    "chrome-extension",
+    "prompt-engineering",
+    "context-engineering",
+    "tokenizer",
+    "llm",
+    "productivity",
+    "offline"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node extension/tests/core.test.mjs && node extension/tests/pack.test.mjs && node extension/tests/compact.test.mjs && node extension/tests/evaluate.test.mjs",
+    "test:core": "node extension/tests/core.test.mjs",
+    "test:pack": "node extension/tests/pack.test.mjs",
+    "test:compact": "node extension/tests/compact.test.mjs",
+    "test:evaluate": "node extension/tests/evaluate.test.mjs"
+  }
+}
